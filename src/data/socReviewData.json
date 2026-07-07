@@ -1,0 +1,3583 @@
+[
+  {
+    "name": "Apple A10 Fusion",
+    "intro": "Apple, 2016",
+    "cores": [
+      0,
+      2,
+      0,
+      2
+    ],
+    "Gb6": {
+      "single": 770,
+      "multi": 1400
+    },
+    "arch": "Hurricane + Zephyr (ARMv8-A)",
+    "process": "16nm TSMC FinFET",
+    "cache": "L1: 64KB+64KB+32KB+32KB, L2: 3MB shared, L3: 4MB",
+    "gpu": "PowerVR GT7600 (6core)",
+    "note": "",
+    "socpk_cpu_score": 205.9,
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Apple A11 Bionic",
+    "intro": "Apple, 2017",
+    "cores": [
+      0,
+      2,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 930,
+      "multi": 2350
+    },
+    "arch": "Monsoon + Mistral (ARMv8.2-A)",
+    "process": "10nm TSMC FinFET",
+    "cache": "L1: 64KB+64KB*2+32KB+32KB*4, L2: 8MB shared",
+    "gpu": "Apple 3-core GPU",
+    "note": "",
+    "socpk_cpu_score": 86.2,
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Apple A12 Bionic",
+    "intro": "Apple, 2018",
+    "cores": [
+      0,
+      2,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 1144,
+      "multi": 3155
+    },
+    "arch": "Vortex + Tempest (ARMv8.3-A)",
+    "process": "7nm TSMC N7",
+    "cache": "L1: 128KB+128KB*2+32KB+32KB*4, L2: 8MB shared",
+    "gpu": "Apple 4-core GPU",
+    "note": "",
+    "socpk_cpu_score": 95.7,
+    "gb6_source": "socpk::valid"
+  },
+  {
+    "name": "Apple A13 Bionic",
+    "intro": "Apple, 2019",
+    "cores": [
+      0,
+      2,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 1747,
+      "multi": 4090
+    },
+    "arch": "Lightning + Thunder (ARMv8.4-A)",
+    "process": "7nm TSMC N7P",
+    "cache": "L1: 192KB+128KB*2+48KB+32KB*4, L2: 8MB shared, SLC: 16MB",
+    "gpu": "Apple 4-core GPU",
+    "note": "",
+    "socpk_cpu_score": 117.8,
+    "gb6_source": "socpk::valid"
+  },
+  {
+    "name": "Apple A14 Bionic",
+    "intro": "Apple, 2020",
+    "cores": [
+      0,
+      2,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 2100,
+      "multi": 5100
+    },
+    "arch": "Firestorm + Icestorm (ARMv8.5-A)",
+    "process": "5nm TSMC N5",
+    "cache": "L1: 192KB+128KB*2+96KB+48KB*4, L2: 8MB P-core+4MB E-core, SLC: 16MB",
+    "gpu": "Apple 4-core GPU",
+    "note": "",
+    "socpk_cpu_score": 138.7,
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Apple A15 Bionic",
+    "intro": "Apple, 2021",
+    "cores": [
+      0,
+      2,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 2442,
+      "multi": 6454
+    },
+    "arch": "Avalanche + Blizzard (ARMv8.6-A)",
+    "process": "5nm TSMC N5P",
+    "cache": "L1: 192KB+128KB*2+96KB+64KB*4, L2: 12MB P-core+4MB E-core, SLC: 32MB",
+    "gpu": "Apple 5-core GPU",
+    "note": "",
+    "socpk_cpu_score": 164.7,
+    "gb6_source": "socpk::valid"
+  },
+  {
+    "name": "Apple A16 Bionic",
+    "intro": "Apple, 2022",
+    "cores": [
+      0,
+      2,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 2671,
+      "multi": 7271
+    },
+    "arch": "Everest + Sawtooth (ARMv8.6-A)",
+    "process": "4nm TSMC N4P",
+    "cache": "L1: 192KB+128KB*2+96KB+64KB*4, L2: 16MB P-core+4MB E-core, SLC: 24MB",
+    "gpu": "Apple 5-core GPU",
+    "note": "",
+    "socpk_cpu_score": 174.6,
+    "gb6_source": "socpk::valid"
+  },
+  {
+    "name": "Apple A17 Pro",
+    "intro": "Apple, 2023",
+    "cores": [
+      0,
+      2,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 2900,
+      "multi": 7400
+    },
+    "arch": "Apple A17 P-core + E-core (ARMv8.6-A)",
+    "process": "3nm TSMC N3B",
+    "cache": "L1: 192KB+128KB*2+96KB+64KB*4, L2: 16MB P-core+4MB E-core, SLC: 24MB",
+    "gpu": "Apple 6-core GPU",
+    "note": "",
+    "socpk_cpu_score": 29.6,
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Apple A18",
+    "intro": "Apple, 2024",
+    "cores": [
+      0,
+      2,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 3509,
+      "multi": 9018
+    },
+    "arch": "Apple A18 P-core + E-core (ARMv9.2-A)",
+    "process": "3nm TSMC N3E",
+    "cache": "L1: 192KB+128KB*2+96KB+64KB*4, L2: 16MB+4MB, SLC: 24MB",
+    "gpu": "Apple 5-core GPU",
+    "note": "",
+    "socpk_cpu_score": 110.4,
+    "gb6_source": "socpk::valid"
+  },
+  {
+    "name": "Apple A18 Pro",
+    "intro": "Apple, 2024",
+    "cores": [
+      0,
+      2,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 3605,
+      "multi": 9376
+    },
+    "arch": "Apple A18 Pro P-core + E-core (ARMv9.2-A)",
+    "process": "3nm TSMC N3E",
+    "cache": "L1: 192KB+128KB*2+96KB+64KB*4, L2: 16MB+4MB, SLC: 24MB",
+    "gpu": "Apple 6-core GPU",
+    "note": "",
+    "socpk_cpu_score": 21.7,
+    "gb6_source": "socpk::valid"
+  },
+  {
+    "name": "Apple A19",
+    "intro": "Apple, 2026",
+    "cores": [
+      0,
+      2,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 3500,
+      "multi": 8800
+    },
+    "arch": "Apple A19 P-core + E-core (ARMv9.3-A)",
+    "process": "3nm TSMC N3P",
+    "cache": "L1: 192KB+128KB*2+96KB+64KB*4, L2: 16MB P-core+4MB E-core, SLC: 24MB",
+    "gpu": "Apple 5-core GPU",
+    "note": "",
+    "socpk_cpu_score": 85.4,
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Apple A19 Pro",
+    "intro": "Apple, 2026",
+    "cores": [
+      0,
+      2,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 3700,
+      "multi": 9200
+    },
+    "arch": "Apple A19 Pro P-core + E-core (ARMv9.3-A)",
+    "process": "3nm TSMC N3P",
+    "cache": "L1: 192KB+128KB*2+96KB+64KB*4, L2: 16MB P-core+4MB E-core, SLC: 24MB",
+    "gpu": "Apple 6-core GPU",
+    "note": "",
+    "socpk_cpu_score": 18.2,
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Dimensity 1000",
+    "intro": "MediaTek, 2020",
+    "cores": [
+      0,
+      4,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 780,
+      "multi": 2900
+    },
+    "arch": "Cortex-A77+A55 (ARMv8.2-A)",
+    "process": "7nm TSMC N7",
+    "cache": "L3: 2MB",
+    "gpu": "Mali-G77 MC9",
+    "note": "",
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Dimensity 1000+",
+    "intro": "MediaTek, 2020",
+    "cores": [
+      0,
+      4,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 800,
+      "multi": 3000
+    },
+    "arch": "Cortex-A77+A55 (ARMv8.2-A)",
+    "process": "7nm TSMC N7",
+    "cache": "L3: 2MB",
+    "gpu": "Mali-G77 MC9",
+    "note": "",
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Dimensity 1080",
+    "intro": "MediaTek, 2023",
+    "cores": [
+      0,
+      2,
+      0,
+      6
+    ],
+    "Gb6": {
+      "single": 967,
+      "multi": 2271
+    },
+    "arch": "Cortex-A78+A55 (ARMv8.2-A)",
+    "process": "6nm TSMC N6",
+    "cache": "",
+    "gpu": "Mali-G68 MC4",
+    "note": "",
+    "gb6_source": "socpk::raw"
+  },
+  {
+    "name": "Dimensity 1100",
+    "intro": "MediaTek, 2021",
+    "cores": [
+      0,
+      4,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 850,
+      "multi": 3200
+    },
+    "arch": "Cortex-A78+A55 (ARMv8.2-A)",
+    "process": "6nm TSMC N6",
+    "cache": "L3: 2MB",
+    "gpu": "Mali-G77 MC9",
+    "note": "",
+    "socpk_cpu_score": 42.0,
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Dimensity 1200",
+    "intro": "MediaTek, 2021",
+    "cores": [
+      1,
+      3,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 930,
+      "multi": 3400
+    },
+    "arch": "Cortex-A78+A78+A55 (ARMv8.2-A)",
+    "process": "6nm TSMC N6",
+    "cache": "L3: 2MB",
+    "gpu": "Mali-G77 MC9",
+    "note": "",
+    "socpk_cpu_score": 96.3,
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Dimensity 1300",
+    "intro": "MediaTek, 2022",
+    "cores": [
+      1,
+      3,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 950,
+      "multi": 3450
+    },
+    "arch": "Cortex-A78+A78+A55 (ARMv8.2-A)",
+    "process": "6nm TSMC N6",
+    "cache": "L3: 2MB",
+    "gpu": "Mali-G77 MC9",
+    "note": "",
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Dimensity 6020",
+    "intro": "MediaTek, 2023",
+    "cores": [
+      0,
+      2,
+      0,
+      6
+    ],
+    "Gb6": {
+      "single": 702,
+      "multi": 1821
+    },
+    "arch": "Cortex-A76+A55 (ARMv8.2-A)",
+    "process": "7nm TSMC N7",
+    "cache": "",
+    "gpu": "Mali-G57 MC2",
+    "note": "",
+    "gb6_source": "socpk::valid"
+  },
+  {
+    "name": "Dimensity 6080",
+    "intro": "MediaTek, 2023",
+    "cores": [
+      0,
+      2,
+      0,
+      6
+    ],
+    "Gb6": {
+      "single": 620,
+      "multi": 1850
+    },
+    "arch": "Cortex-A76+A55 (ARMv8.2-A)",
+    "process": "6nm TSMC N6",
+    "cache": "",
+    "gpu": "Mali-G57 MC2",
+    "note": "",
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Dimensity 6100+",
+    "intro": "MediaTek, 2023",
+    "cores": [
+      0,
+      2,
+      0,
+      6
+    ],
+    "Gb6": {
+      "single": 580,
+      "multi": 1750
+    },
+    "arch": "Cortex-A76+A55 (ARMv8.2-A)",
+    "process": "6nm TSMC N6",
+    "cache": "",
+    "gpu": "Mali-G57 MC2",
+    "note": "",
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Dimensity 700",
+    "intro": "MediaTek, 2021",
+    "cores": [
+      0,
+      2,
+      0,
+      6
+    ],
+    "Gb6": {
+      "single": 702,
+      "multi": 1821
+    },
+    "arch": "Cortex-A76+A55 (ARMv8.2-A)",
+    "process": "7nm TSMC N7",
+    "cache": "",
+    "gpu": "Mali-G57 MC2",
+    "note": "",
+    "gb6_source": "socpk::valid"
+  },
+  {
+    "name": "Dimensity 7020",
+    "intro": "MediaTek, 2023",
+    "cores": [
+      0,
+      2,
+      0,
+      6
+    ],
+    "Gb6": {
+      "single": 750,
+      "multi": 2400
+    },
+    "arch": "Cortex-A78+A55 (ARMv8.2-A)",
+    "process": "6nm TSMC N6",
+    "cache": "",
+    "gpu": "IMG BXM-8-256",
+    "note": "",
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Dimensity 7025",
+    "intro": "MediaTek, 2024",
+    "cores": [
+      0,
+      2,
+      0,
+      6
+    ],
+    "Gb6": {
+      "single": 770,
+      "multi": 2500
+    },
+    "arch": "Cortex-A78+A55 (ARMv8.2-A)",
+    "process": "6nm TSMC N6",
+    "cache": "",
+    "gpu": "IMG BXM-8-256",
+    "note": "",
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Dimensity 7050",
+    "intro": "MediaTek, 2023",
+    "cores": [
+      0,
+      2,
+      0,
+      6
+    ],
+    "Gb6": {
+      "single": 800,
+      "multi": 2550
+    },
+    "arch": "Cortex-A78+A55 (ARMv8.2-A)",
+    "process": "6nm TSMC N6",
+    "cache": "",
+    "gpu": "Mali-G68 MC4",
+    "note": "",
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Dimensity 720",
+    "intro": "MediaTek, 2020",
+    "cores": [
+      0,
+      2,
+      0,
+      6
+    ],
+    "Gb6": {
+      "single": 600,
+      "multi": 1800
+    },
+    "arch": "Cortex-A76+A55 (ARMv8.2-A)",
+    "process": "7nm TSMC N7",
+    "cache": "",
+    "gpu": "Mali-G57 MC3",
+    "note": "",
+    "socpk_cpu_score": 47.9,
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Dimensity 7200",
+    "intro": "MediaTek, 2023",
+    "cores": [
+      0,
+      2,
+      0,
+      6
+    ],
+    "Gb6": {
+      "single": 850,
+      "multi": 2800
+    },
+    "arch": "Cortex-A715+A510 (ARMv9-A)",
+    "process": "4nm TSMC N4",
+    "cache": "L3: 4MB",
+    "gpu": "Mali-G610 MC4",
+    "note": "",
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Dimensity 7300",
+    "intro": "MediaTek, 2024",
+    "cores": [
+      0,
+      4,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 1000,
+      "multi": 3100
+    },
+    "arch": "Cortex-A78+A55 (ARMv8.2-A)",
+    "process": "4nm TSMC N4",
+    "cache": "L3: 4MB",
+    "gpu": "Mali-G615 MC2",
+    "note": "",
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Dimensity 7300X",
+    "intro": "MediaTek, 2024",
+    "cores": [
+      0,
+      4,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 1050,
+      "multi": 3200
+    },
+    "arch": "Cortex-A78+A55 (ARMv8.2-A)",
+    "process": "4nm TSMC N4",
+    "cache": "L3: 4MB",
+    "gpu": "Mali-G615 MC2",
+    "note": "",
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Dimensity 8000",
+    "intro": "MediaTek, 2022",
+    "cores": [
+      0,
+      4,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 850,
+      "multi": 3300
+    },
+    "arch": "Cortex-A78+A55 (ARMv8.2-A)",
+    "process": "5nm TSMC N5",
+    "cache": "L3: 4MB",
+    "gpu": "Mali-G610 MC6",
+    "note": "",
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Dimensity 800U",
+    "intro": "MediaTek, 2020",
+    "cores": [
+      0,
+      2,
+      0,
+      6
+    ],
+    "Gb6": {
+      "single": 620,
+      "multi": 1900
+    },
+    "arch": "Cortex-A76+A55 (ARMv8.2-A)",
+    "process": "7nm TSMC N7",
+    "cache": "",
+    "gpu": "Mali-G57 MC3",
+    "note": "",
+    "socpk_cpu_score": 21.8,
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Dimensity 810",
+    "intro": "MediaTek, 2021",
+    "cores": [
+      0,
+      2,
+      0,
+      6
+    ],
+    "Gb6": {
+      "single": 650,
+      "multi": 1950
+    },
+    "arch": "Cortex-A76+A55 (ARMv8.2-A)",
+    "process": "6nm TSMC N6",
+    "cache": "",
+    "gpu": "Mali-G57 MC2",
+    "note": "",
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Dimensity 8100",
+    "intro": "MediaTek, 2022",
+    "cores": [
+      0,
+      4,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 1256,
+      "multi": 4042
+    },
+    "arch": "Cortex-A78+A55 (ARMv8.2-A)",
+    "process": "5nm TSMC N5",
+    "cache": "L3: 4MB",
+    "gpu": "Mali-G610 MC6",
+    "note": "",
+    "socpk_cpu_score": 204.5,
+    "gb6_source": "socpk::valid"
+  },
+  {
+    "name": "Dimensity 820",
+    "intro": "MediaTek, 2020",
+    "cores": [
+      0,
+      4,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 843,
+      "multi": 2574
+    },
+    "arch": "Cortex-A76+A55 (ARMv8.2-A)",
+    "process": "7nm TSMC N7",
+    "cache": "",
+    "gpu": "Mali-G57 MC5",
+    "note": "",
+    "socpk_cpu_score": 138.1,
+    "gb6_source": "socpk::raw"
+  },
+  {
+    "name": "Dimensity 8200",
+    "intro": "MediaTek, 2023",
+    "cores": [
+      1,
+      3,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 1248,
+      "multi": 3809
+    },
+    "arch": "Cortex-A78+A78+A55 (ARMv8.2-A)",
+    "process": "4nm TSMC N4",
+    "cache": "L3: 4MB",
+    "gpu": "Mali-G610 MC6",
+    "note": "",
+    "gb6_source": "socpk::raw"
+  },
+  {
+    "name": "Dimensity 8300",
+    "intro": "MediaTek, 2023",
+    "cores": [
+      1,
+      3,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 1400,
+      "multi": 4800
+    },
+    "arch": "Cortex-A715+A715+A510 (ARMv9-A)",
+    "process": "4nm TSMC N4P",
+    "cache": "L3: 4MB, SLC: 4MB",
+    "gpu": "Mali-G615 MC6",
+    "note": "",
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Dimensity 8400",
+    "intro": "MediaTek, 2025",
+    "cores": [
+      1,
+      3,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 1600,
+      "multi": 5500
+    },
+    "arch": "Cortex-A725+A725+A520 (ARMv9.2-A)",
+    "process": "4nm TSMC N4P",
+    "cache": "SLC: 4MB",
+    "gpu": "Mali-G720 MC7",
+    "note": "",
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Dimensity 900",
+    "intro": "MediaTek, 2021",
+    "cores": [
+      0,
+      2,
+      0,
+      6
+    ],
+    "Gb6": {
+      "single": 700,
+      "multi": 2200
+    },
+    "arch": "Cortex-A78+A55 (ARMv8.2-A)",
+    "process": "6nm TSMC N6",
+    "cache": "",
+    "gpu": "Mali-G68 MC4",
+    "note": "",
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Dimensity 9000",
+    "intro": "MediaTek, 2022",
+    "cores": [
+      1,
+      3,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 1280,
+      "multi": 4400
+    },
+    "arch": "Cortex-X2+A710+A510 (ARMv9-A)",
+    "process": "4nm TSMC N4",
+    "cache": "L3: 8MB, SLC: 6MB",
+    "gpu": "Mali-G710 MC10",
+    "note": "",
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Dimensity 9000+",
+    "intro": "MediaTek, 2022",
+    "cores": [
+      1,
+      3,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 1320,
+      "multi": 4450
+    },
+    "arch": "Cortex-X2+A710+A510 (ARMv9-A)",
+    "process": "4nm TSMC N4",
+    "cache": "L3: 8MB, SLC: 6MB",
+    "gpu": "Mali-G710 MC10",
+    "note": "",
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Dimensity 920",
+    "intro": "MediaTek, 2021",
+    "cores": [
+      0,
+      2,
+      0,
+      6
+    ],
+    "Gb6": {
+      "single": 911,
+      "multi": 2304
+    },
+    "arch": "Cortex-A78+A55 (ARMv8.2-A)",
+    "process": "6nm TSMC N6",
+    "cache": "",
+    "gpu": "Mali-G68 MC4",
+    "note": "",
+    "gb6_source": "socpk::raw"
+  },
+  {
+    "name": "Dimensity 9200",
+    "intro": "MediaTek, 2023",
+    "cores": [
+      1,
+      3,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 1616,
+      "multi": 5314
+    },
+    "arch": "Cortex-X3+A715+A510 (ARMv9-A)",
+    "process": "4nm TSMC N4P",
+    "cache": "L3: 8MB, SLC: 6MB",
+    "gpu": "Immortalis-G715 MC11",
+    "note": "",
+    "socpk_cpu_score": 81.6,
+    "gb6_source": "socpk::valid"
+  },
+  {
+    "name": "Dimensity 9200+",
+    "intro": "MediaTek, 2023",
+    "cores": [
+      1,
+      3,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 1905,
+      "multi": 5119
+    },
+    "arch": "Cortex-X3+A715+A510 (ARMv9-A)",
+    "process": "4nm TSMC N4P",
+    "cache": "L3: 8MB, SLC: 6MB",
+    "gpu": "Immortalis-G715 MC11",
+    "note": "",
+    "gb6_source": "socpk::raw"
+  },
+  {
+    "name": "Dimensity 930",
+    "intro": "MediaTek, 2022",
+    "cores": [
+      0,
+      2,
+      0,
+      6
+    ],
+    "Gb6": {
+      "single": 730,
+      "multi": 2350
+    },
+    "arch": "Cortex-A78+A55 (ARMv8.2-A)",
+    "process": "6nm TSMC N6",
+    "cache": "",
+    "gpu": "IMG BXM-8-256",
+    "note": "",
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Dimensity 9300",
+    "intro": "MediaTek, 2024",
+    "cores": [
+      1,
+      3,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 2200,
+      "multi": 7500
+    },
+    "arch": "Cortex-X4+X4+A720+A720 (ARMv9.2-A)",
+    "process": "4nm TSMC N4P",
+    "cache": "L3: 8MB, SLC: 8MB",
+    "gpu": "Immortalis-G720 MC12",
+    "note": "",
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Dimensity 9300+",
+    "intro": "MediaTek, 2024",
+    "cores": [
+      1,
+      3,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 2300,
+      "multi": 7750
+    },
+    "arch": "Cortex-X4+X4+A720+A720 (ARMv9.2-A)",
+    "process": "4nm TSMC N4P",
+    "cache": "L3: 8MB, SLC: 8MB",
+    "gpu": "Immortalis-G720 MC12",
+    "note": "",
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Dimensity 9400",
+    "intro": "MediaTek, 2025",
+    "cores": [
+      1,
+      3,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 3010,
+      "multi": 9317
+    },
+    "arch": "Cortex-X925+X4+A720+A720 (ARMv9.2-A)",
+    "process": "3nm TSMC N3E",
+    "cache": "L3: 12MB, SLC: 10MB",
+    "gpu": "Immortalis-G925 MC12",
+    "note": "",
+    "socpk_cpu_score": 114.2,
+    "gb6_source": "socpk::valid"
+  },
+  {
+    "name": "Dimensity 9500",
+    "intro": "MediaTek, 2026",
+    "cores": [
+      1,
+      3,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 3600,
+      "multi": 11200
+    },
+    "arch": "C1-Ultra+C1-Pro+A725+A520 (ARMv9.3-A)",
+    "process": "3nm TSMC N3P",
+    "cache": "",
+    "gpu": "Immortalis-G930 MC14",
+    "note": "",
+    "socpk_cpu_score": 119.9,
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Exynos 1080",
+    "intro": "Samsung, 2020",
+    "cores": [
+      1,
+      3,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 880,
+      "multi": 3100
+    },
+    "arch": "Cortex-A78+A78+A55 (ARMv8.2-A)",
+    "process": "5nm Samsung 5LPE",
+    "cache": "",
+    "gpu": "Mali-G78 MP10",
+    "note": "",
+    "socpk_cpu_score": 131.4,
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Exynos 1280",
+    "intro": "Samsung, 2022",
+    "cores": [
+      0,
+      2,
+      0,
+      6
+    ],
+    "Gb6": {
+      "single": 750,
+      "multi": 2100
+    },
+    "arch": "Cortex-A78+A55 (ARMv8.2-A)",
+    "process": "5nm Samsung 5LPE",
+    "cache": "",
+    "gpu": "Mali-G68 MP4",
+    "note": "",
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Exynos 1380",
+    "intro": "Samsung, 2023",
+    "cores": [
+      0,
+      4,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 850,
+      "multi": 2700
+    },
+    "arch": "Cortex-A78+A55 (ARMv8.2-A)",
+    "process": "5nm Samsung 5LPE",
+    "cache": "",
+    "gpu": "Mali-G68 MP5",
+    "note": "",
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Exynos 1480",
+    "intro": "Samsung, 2024",
+    "cores": [
+      0,
+      4,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 1100,
+      "multi": 3500
+    },
+    "arch": "Cortex-A78+A55 (ARMv8.2-A)",
+    "process": "4nm Samsung 4LPP",
+    "cache": "",
+    "gpu": "Xclipse 530 (AMD RDNA 2)",
+    "note": "",
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Exynos 1580",
+    "intro": "Samsung, 2024",
+    "cores": [
+      1,
+      3,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 1400,
+      "multi": 4300
+    },
+    "arch": "Cortex-A720+A720+A520 (ARMv9.2-A)",
+    "process": "4nm Samsung 4LPP+",
+    "cache": "",
+    "gpu": "Xclipse 540 (AMD RDNA 3)",
+    "note": "",
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Exynos 2100",
+    "intro": "Samsung, 2021",
+    "cores": [
+      1,
+      3,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 1100,
+      "multi": 3700
+    },
+    "arch": "Cortex-X1+A78+A55 (ARMv8.2-A)",
+    "process": "5nm Samsung 5LPE",
+    "cache": "L2: 512KB+512KB*3+*, L3: 4MB",
+    "gpu": "Mali-G78 MP14",
+    "note": "",
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Exynos 2200",
+    "intro": "Samsung, 2022",
+    "cores": [
+      1,
+      3,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 1200,
+      "multi": 3700
+    },
+    "arch": "Cortex-X2+A710+A510 (ARMv9-A)",
+    "process": "4nm Samsung 4LPE",
+    "cache": "SLC: 4MB",
+    "gpu": "Xclipse 920 (AMD RDNA 2)",
+    "note": "",
+    "socpk_cpu_score": 74.4,
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Exynos 2400",
+    "intro": "Samsung, 2024",
+    "cores": [
+      1,
+      5,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 1958,
+      "multi": 4638
+    },
+    "arch": "Cortex-X4+A720+A720+A520 (ARMv9.2-A)",
+    "process": "4nm Samsung 4LPP+",
+    "cache": "SLC: 8MB",
+    "gpu": "Xclipse 940 (AMD RDNA 3)",
+    "note": "",
+    "gb6_source": "socpk::valid"
+  },
+  {
+    "name": "Exynos 2500",
+    "intro": "Samsung, 2025",
+    "cores": [
+      1,
+      7,
+      0,
+      2
+    ],
+    "Gb6": {
+      "single": 2600,
+      "multi": 8300
+    },
+    "arch": "Cortex-X925+A725+A725+A520 (ARMv9.2-A)",
+    "process": "3nm Samsung 3GAP",
+    "cache": "",
+    "gpu": "Xclipse 950 (AMD RDNA 3)",
+    "note": "",
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Exynos 2600",
+    "intro": "Samsung, 2026",
+    "cores": [
+      1,
+      9,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": 3100,
+      "multi": 10500
+    },
+    "arch": "C1-Ultra+C1-Pro+C1-Pro (ARMv9.3-A)",
+    "process": "2nm Samsung SF2",
+    "cache": "",
+    "gpu": "Xclipse 960 (AMD RDNA 4)",
+    "note": "",
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Exynos 8890",
+    "intro": "Samsung, 2016",
+    "cores": [
+      0,
+      4,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 380,
+      "multi": 1600
+    },
+    "arch": "Mongoose M1 + Cortex-A53 (ARMv8-A)",
+    "process": "14nm Samsung FinFET LPP",
+    "cache": "L2: 2MB+256KB*4",
+    "gpu": "Mali-T880 MP12",
+    "note": "",
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Exynos 8895",
+    "intro": "Samsung, 2017",
+    "cores": [
+      0,
+      4,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 430,
+      "multi": 1900
+    },
+    "arch": "Mongoose M2 + Cortex-A53 (ARMv8-A)",
+    "process": "10nm Samsung FinFET LPE",
+    "cache": "L2: 2MB+256KB*4, L3: 1.5MB",
+    "gpu": "Mali-G71 MP20",
+    "note": "",
+    "socpk_cpu_score": 125.1,
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Exynos 9810",
+    "intro": "Samsung, 2018",
+    "cores": [
+      0,
+      4,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 680,
+      "multi": 2200
+    },
+    "arch": "Mongoose M3 + Cortex-A55 (ARMv8.2-A)",
+    "process": "10nm Samsung FinFET LPP",
+    "cache": "L2: 1MB*4+*, L3: 4MB",
+    "gpu": "Mali-G72 MP18",
+    "note": "",
+    "socpk_cpu_score": 123.1,
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Exynos 9820",
+    "intro": "Samsung, 2019",
+    "cores": [
+      0,
+      2,
+      2,
+      4
+    ],
+    "Gb6": {
+      "single": 780,
+      "multi": 2400
+    },
+    "arch": "Mongoose M4 + Cortex-A75+A55 (ARMv8.2-A)",
+    "process": "8nm Samsung 8LPP",
+    "cache": "L2: 512KB*2+256KB*2+*, L3: 4MB",
+    "gpu": "Mali-G76 MP12",
+    "note": "",
+    "socpk_cpu_score": 29.0,
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Exynos 9825",
+    "intro": "Samsung, 2019",
+    "cores": [
+      0,
+      2,
+      2,
+      4
+    ],
+    "Gb6": {
+      "single": 820,
+      "multi": 2500
+    },
+    "arch": "Mongoose M4 + Cortex-A75+A55 (ARMv8.2-A)",
+    "process": "7nm Samsung 7LPE",
+    "cache": "L2: 512KB*2+256KB*2+*, L3: 4MB",
+    "gpu": "Mali-G76 MP12",
+    "note": "",
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Exynos 990",
+    "intro": "Samsung, 2020",
+    "cores": [
+      0,
+      2,
+      2,
+      4
+    ],
+    "Gb6": {
+      "single": 900,
+      "multi": 3000
+    },
+    "arch": "Mongoose M5 + Cortex-A76+A55 (ARMv8.2-A)",
+    "process": "7nm Samsung 7LPP",
+    "cache": "L2: 1MB*2+256KB*2+*, L3: 2MB system cache",
+    "gpu": "Mali-G77 MP11",
+    "note": "",
+    "socpk_cpu_score": 56.4,
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Google Tensor G1",
+    "intro": "Google, 2021",
+    "cores": [
+      0,
+      2,
+      2,
+      4
+    ],
+    "Gb6": {
+      "single": 1050,
+      "multi": 2850
+    },
+    "arch": "Cortex-X1+A76+A55 (ARMv8.2-A)",
+    "process": "5nm Samsung 5LPE",
+    "cache": "L3: 4MB, SLC: 4MB",
+    "gpu": "Mali-G78 MP20",
+    "note": "",
+    "socpk_cpu_score": 66.4,
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Google Tensor G2",
+    "intro": "Google, 2022",
+    "cores": [
+      0,
+      2,
+      2,
+      4
+    ],
+    "Gb6": {
+      "single": 1150,
+      "multi": 3200
+    },
+    "arch": "Cortex-X1+A78+A55 (ARMv8.2-A)",
+    "process": "5nm Samsung 5LPE",
+    "cache": "L3: 4MB, SLC: 8MB",
+    "gpu": "Mali-G710 MP7",
+    "note": "",
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Google Tensor G3",
+    "intro": "Google, 2023",
+    "cores": [
+      1,
+      4,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 1672,
+      "multi": 4476
+    },
+    "arch": "Cortex-X3+A715+A510 (ARMv9-A)",
+    "process": "4nm Samsung 4LPP",
+    "cache": "SLC: 8MB",
+    "gpu": "Mali-G715 MP7",
+    "note": "",
+    "socpk_cpu_score": 348.1,
+    "gb6_source": "socpk::valid"
+  },
+  {
+    "name": "Google Tensor G4",
+    "intro": "Google, 2024",
+    "cores": [
+      1,
+      3,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 1900,
+      "multi": 4700
+    },
+    "arch": "Cortex-X4+A720+A520 (ARMv9.2-A)",
+    "process": "3nm Samsung SF3",
+    "cache": "SLC: 8MB",
+    "gpu": "Mali-G715 MP7",
+    "note": "",
+    "socpk_cpu_score": 232.9,
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Google Tensor G5",
+    "intro": "Google, 2025",
+    "cores": [
+      1,
+      5,
+      0,
+      2
+    ],
+    "Gb6": {
+      "single": 2600,
+      "multi": 7800
+    },
+    "arch": "Cortex-X925+A725+A520 (ARMv9.2-A)",
+    "process": "3nm TSMC N3E",
+    "cache": "SLC: 8MB",
+    "gpu": "IMG DXT-72-48",
+    "note": "",
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Helio G100",
+    "intro": "MediaTek, 2024",
+    "cores": [
+      0,
+      2,
+      0,
+      6
+    ],
+    "Gb6": {
+      "single": 560,
+      "multi": 1900
+    },
+    "arch": "Cortex-A76+A55 (ARMv8.2-A)",
+    "process": "6nm TSMC N6",
+    "cache": "",
+    "gpu": "Mali-G57 MC2",
+    "note": "",
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Helio G80",
+    "intro": "MediaTek, 2020",
+    "cores": [
+      0,
+      2,
+      0,
+      6
+    ],
+    "Gb6": {
+      "single": 400,
+      "multi": 1450
+    },
+    "arch": "Cortex-A75+A55 (ARMv8.2-A)",
+    "process": "12nm TSMC 12FFC",
+    "cache": "",
+    "gpu": "Mali-G52 MC2",
+    "note": "",
+    "socpk_cpu_score": 42.9,
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Helio G90T",
+    "intro": "MediaTek, 2019",
+    "cores": [
+      0,
+      2,
+      0,
+      6
+    ],
+    "Gb6": {
+      "single": 500,
+      "multi": 1650
+    },
+    "arch": "Cortex-A76+A55 (ARMv8.2-A)",
+    "process": "12nm TSMC 12FFC",
+    "cache": "",
+    "gpu": "Mali-G76 MC4",
+    "note": "",
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Helio G95",
+    "intro": "MediaTek, 2020",
+    "cores": [
+      0,
+      2,
+      0,
+      6
+    ],
+    "Gb6": {
+      "single": 520,
+      "multi": 1700
+    },
+    "arch": "Cortex-A76+A55 (ARMv8.2-A)",
+    "process": "12nm TSMC 12FFC",
+    "cache": "",
+    "gpu": "Mali-G76 MC4",
+    "note": "",
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Helio G99",
+    "intro": "MediaTek, 2022",
+    "cores": [
+      0,
+      2,
+      0,
+      6
+    ],
+    "Gb6": {
+      "single": 732,
+      "multi": 1984
+    },
+    "arch": "Cortex-A76+A55 (ARMv8.2-A)",
+    "process": "6nm TSMC N6",
+    "cache": "",
+    "gpu": "Mali-G57 MC2",
+    "note": "",
+    "socpk_cpu_score": 77.3,
+    "gb6_source": "socpk::raw"
+  },
+  {
+    "name": "Kirin 9000",
+    "intro": "Huawei, 2020",
+    "cores": [
+      1,
+      3,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 1291,
+      "multi": 3851
+    },
+    "arch": "Cortex-A77+A77+A55 (ARMv8.2-A)",
+    "process": "5nm TSMC N5",
+    "cache": "L3: 4MB, SLC: 8MB",
+    "gpu": "Mali-G78 MP24",
+    "note": "",
+    "socpk_cpu_score": 249.4,
+    "gb6_source": "socpk::valid"
+  },
+  {
+    "name": "Kirin 9000E",
+    "intro": "Huawei, 2020",
+    "cores": [
+      1,
+      3,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 980,
+      "multi": 3600
+    },
+    "arch": "Cortex-A77+A77+A55 (ARMv8.2-A)",
+    "process": "5nm TSMC N5",
+    "cache": "SLC: 8MB",
+    "gpu": "Mali-G78 MP22",
+    "note": "",
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Kirin 9000S",
+    "intro": "Huawei, 2023",
+    "cores": [
+      1,
+      3,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 1150,
+      "multi": 3352
+    },
+    "arch": "Taishan Big+Taishan Mid+Cortex-A510 (ARMv8.x)",
+    "process": "7nm SMIC N+2",
+    "cache": "",
+    "gpu": "Maleoon 910 MP4",
+    "note": "",
+    "socpk_cpu_score": 116.4,
+    "gb6_source": "socpk::valid"
+  },
+  {
+    "name": "Kirin 9010",
+    "intro": "Huawei, 2024",
+    "cores": [
+      1,
+      3,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 1458,
+      "multi": 4699
+    },
+    "arch": "Taishan V120+Taishan Mid+A510 (ARMv9)",
+    "process": "7nm SMIC N+2",
+    "cache": "",
+    "gpu": "Maleoon 910 MP4",
+    "note": "",
+    "socpk_cpu_score": 87.5,
+    "gb6_source": "socpk::valid"
+  },
+  {
+    "name": "Kirin 9020",
+    "intro": "Huawei, 2024",
+    "cores": [
+      1,
+      3,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 1600,
+      "multi": 5000
+    },
+    "arch": "Taishan Big+Mid+Little (ARMv9)",
+    "process": "5nm SMIC",
+    "cache": "",
+    "gpu": "Maleoon 920",
+    "note": "",
+    "socpk_cpu_score": 142.0,
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Kirin 9100",
+    "intro": "Huawei, 2025",
+    "cores": [
+      1,
+      3,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 2000,
+      "multi": 6200
+    },
+    "arch": "Taishan (ARMv9.2)",
+    "process": "5nm SMIC",
+    "cache": "",
+    "gpu": "Maleoon 930",
+    "note": "",
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Kirin 960",
+    "intro": "Huawei, 2016",
+    "cores": [
+      0,
+      4,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 350,
+      "multi": 1650
+    },
+    "arch": "Cortex-A73+A53 (ARMv8-A)",
+    "process": "16nm TSMC FinFET",
+    "cache": "",
+    "gpu": "Mali-G71 MP8",
+    "note": "",
+    "socpk_cpu_score": 46.8,
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Kirin 970",
+    "intro": "Huawei, 2017",
+    "cores": [
+      0,
+      4,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 380,
+      "multi": 1750
+    },
+    "arch": "Cortex-A73+A53 (ARMv8-A)",
+    "process": "10nm TSMC FinFET",
+    "cache": "",
+    "gpu": "Mali-G72 MP12",
+    "note": "",
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Kirin 980",
+    "intro": "Huawei, 2018",
+    "cores": [
+      0,
+      2,
+      2,
+      4
+    ],
+    "Gb6": {
+      "single": 906,
+      "multi": 2848
+    },
+    "arch": "Cortex-A76+A76+A55 (ARMv8.2-A)",
+    "process": "7nm TSMC N7",
+    "cache": "L3: 4MB",
+    "gpu": "Mali-G76 MP10",
+    "note": "",
+    "socpk_cpu_score": 61.9,
+    "gb6_source": "socpk::valid"
+  },
+  {
+    "name": "Kirin 985",
+    "intro": "Huawei, 2020",
+    "cores": [
+      1,
+      3,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 700,
+      "multi": 2500
+    },
+    "arch": "Cortex-A76+A76+A55 (ARMv8.2-A)",
+    "process": "7nm TSMC N7",
+    "cache": "",
+    "gpu": "Mali-G77 MP8",
+    "note": "",
+    "socpk_cpu_score": 76.5,
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Kirin 990 (4G)",
+    "intro": "Huawei, 2019",
+    "cores": [
+      0,
+      2,
+      2,
+      4
+    ],
+    "Gb6": {
+      "single": 750,
+      "multi": 2900
+    },
+    "arch": "Cortex-A76+A76+A55 (ARMv8.2-A)",
+    "process": "7nm TSMC N7",
+    "cache": "L3: 4MB",
+    "gpu": "Mali-G76 MP16",
+    "note": "",
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Kirin 990 (5G)",
+    "intro": "Huawei, 2019",
+    "cores": [
+      0,
+      2,
+      2,
+      4
+    ],
+    "Gb6": {
+      "single": 770,
+      "multi": 3100
+    },
+    "arch": "Cortex-A76+A76+A55 (ARMv8.2-A)",
+    "process": "7nm+ TSMC N7P",
+    "cache": "L3: 4MB",
+    "gpu": "Mali-G76 MP16",
+    "note": "",
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Snapdragon 6 Gen 1",
+    "intro": "Qualcomm, 2022",
+    "cores": [
+      0,
+      4,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 930,
+      "multi": 2751
+    },
+    "arch": "Kryo (Cortex-A78+A55, ARMv8.2-A)",
+    "process": "4nm Samsung 4LPX",
+    "cache": "L3: 2MB",
+    "gpu": "Adreno 710",
+    "note": "",
+    "socpk_cpu_score": 40.6,
+    "gb6_source": "socpk::valid"
+  },
+  {
+    "name": "Snapdragon 6 Gen 3",
+    "intro": "Qualcomm, 2024",
+    "cores": [
+      0,
+      4,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 900,
+      "multi": 3000
+    },
+    "arch": "Kryo (Cortex-A78+A55, ARMv8.2-A)",
+    "process": "4nm Samsung 4LPX",
+    "cache": "L3: 2MB",
+    "gpu": "Adreno 710",
+    "note": "",
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Snapdragon 7 Gen 1",
+    "intro": "Qualcomm, 2022",
+    "cores": [
+      1,
+      3,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 946,
+      "multi": 2744
+    },
+    "arch": "Kryo (Cortex-A710+A510, ARMv9-A)",
+    "process": "4nm Samsung 4LPX",
+    "cache": "L3: 4MB",
+    "gpu": "Adreno 662",
+    "note": "",
+    "socpk_cpu_score": 82.4,
+    "gb6_source": "socpk::valid"
+  },
+  {
+    "name": "Snapdragon 7 Gen 3",
+    "intro": "Qualcomm, 2024",
+    "cores": [
+      1,
+      3,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 1150,
+      "multi": 3600
+    },
+    "arch": "Kryo (Cortex-A715+A510, ARMv9-A)",
+    "process": "4nm TSMC N4",
+    "cache": "L3: 4MB",
+    "gpu": "Adreno 720",
+    "note": "",
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Snapdragon 7+ Gen 2",
+    "intro": "Qualcomm, 2023",
+    "cores": [
+      1,
+      3,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 1200,
+      "multi": 4000
+    },
+    "arch": "Kryo (Cortex-X2+A710+A510, ARMv9-A)",
+    "process": "4nm TSMC N4",
+    "cache": "L3: 4MB",
+    "gpu": "Adreno 725",
+    "note": "",
+    "socpk_cpu_score": 63.7,
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Snapdragon 7+ Gen 3",
+    "intro": "Qualcomm, 2024",
+    "cores": [
+      1,
+      4,
+      0,
+      3
+    ],
+    "Gb6": {
+      "single": 1852,
+      "multi": 4710
+    },
+    "arch": "Kryo (Cortex-X4+A720+A520, ARMv9.2-A)",
+    "process": "4nm TSMC N4P",
+    "cache": "L3: 4MB",
+    "gpu": "Adreno 732",
+    "note": "",
+    "gb6_source": "socpk::valid"
+  },
+  {
+    "name": "Snapdragon 8 Elite",
+    "intro": "Qualcomm, 2025",
+    "cores": [
+      2,
+      6,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": 3200,
+      "multi": 10000
+    },
+    "arch": "Oryon V2 (ARMv9.2-A)",
+    "process": "3nm TSMC N3E",
+    "cache": "L2: 12MB+12MB, L3: 12MB, SLC: 8MB",
+    "gpu": "Adreno 830",
+    "note": "",
+    "socpk_cpu_score": 69.4,
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Snapdragon 8 Elite Gen 5",
+    "intro": "Qualcomm, 2026",
+    "cores": [
+      2,
+      6,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": 3500,
+      "multi": 11500
+    },
+    "arch": "Oryon V3 (ARMv9.3-A)",
+    "process": "3nm TSMC N3P",
+    "cache": "L2: 16MB+16MB, L3: 16MB, SLC: 12MB",
+    "gpu": "Adreno 840",
+    "note": "",
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Snapdragon 8 Gen 1",
+    "intro": "Qualcomm, 2022",
+    "cores": [
+      1,
+      3,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 1250,
+      "multi": 3850
+    },
+    "arch": "Kryo (Cortex-X2+A710+A510, ARMv9-A)",
+    "process": "4nm Samsung 4LPX",
+    "cache": "L2: 1MB+512KB*3+*, L3: 6MB, SLC: 4MB",
+    "gpu": "Adreno 730",
+    "note": "",
+    "socpk_cpu_score": 47.8,
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Snapdragon 8 Gen 2",
+    "intro": "Qualcomm, 2023",
+    "cores": [
+      1,
+      4,
+      0,
+      3
+    ],
+    "Gb6": {
+      "single": 2036,
+      "multi": 5697
+    },
+    "arch": "Kryo (Cortex-X3+A715+A710+A510, ARMv9-A)",
+    "process": "4nm TSMC N4",
+    "cache": "L2: 1MB+512KB*2+512KB*2+*, L3: 8MB, SLC: 6MB",
+    "gpu": "Adreno 740",
+    "note": "",
+    "socpk_cpu_score": 158.7,
+    "gb6_source": "socpk::valid"
+  },
+  {
+    "name": "Snapdragon 8 Gen 3",
+    "intro": "Qualcomm, 2024",
+    "cores": [
+      1,
+      5,
+      0,
+      2
+    ],
+    "Gb6": {
+      "single": 2213,
+      "multi": 7466
+    },
+    "arch": "Kryo (Cortex-X4+A720+A720+A520, ARMv9.2-A)",
+    "process": "4nm TSMC N4P",
+    "cache": "L2: 2MB+512KB*5+*, L3: 12MB, SLC: 8MB",
+    "gpu": "Adreno 750",
+    "note": "",
+    "socpk_cpu_score": 196.1,
+    "gb6_source": "socpk::valid"
+  },
+  {
+    "name": "Snapdragon 8+ Gen 1",
+    "intro": "Qualcomm, 2022",
+    "cores": [
+      1,
+      3,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 1330,
+      "multi": 4250
+    },
+    "arch": "Kryo (Cortex-X2+A710+A510, ARMv9-A)",
+    "process": "4nm TSMC N4",
+    "cache": "L2: 1MB+512KB*3+*, L3: 6MB, SLC: 4MB",
+    "gpu": "Adreno 730",
+    "note": "",
+    "socpk_cpu_score": 296.2,
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Snapdragon 820",
+    "intro": "Qualcomm, 2016",
+    "cores": [
+      0,
+      2,
+      0,
+      2
+    ],
+    "Gb6": {
+      "single": 350,
+      "multi": 900
+    },
+    "arch": "Kryo (ARMv8-A)",
+    "process": "14nm Samsung FinFET LPP",
+    "cache": "L2: 1MB+1MB",
+    "gpu": "Adreno 530",
+    "note": "",
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Snapdragon 821",
+    "intro": "Qualcomm, 2016",
+    "cores": [
+      0,
+      2,
+      0,
+      2
+    ],
+    "Gb6": {
+      "single": 360,
+      "multi": 920
+    },
+    "arch": "Kryo (ARMv8-A)",
+    "process": "14nm Samsung FinFET LPP",
+    "cache": "L2: 1MB+1MB",
+    "gpu": "Adreno 530",
+    "note": "",
+    "socpk_cpu_score": 137.4,
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Snapdragon 835",
+    "intro": "Qualcomm, 2017",
+    "cores": [
+      0,
+      4,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 380,
+      "multi": 1500
+    },
+    "arch": "Kryo 280 (Cortex-A73+A53, ARMv8-A)",
+    "process": "10nm Samsung FinFET LPE",
+    "cache": "L2: 2MB big+1MB small",
+    "gpu": "Adreno 540",
+    "note": "",
+    "socpk_cpu_score": 100.0,
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Snapdragon 845",
+    "intro": "Qualcomm, 2018",
+    "cores": [
+      0,
+      4,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 520,
+      "multi": 2100
+    },
+    "arch": "Kryo 385 (Cortex-A75+A55, ARMv8.2-A)",
+    "process": "10nm Samsung FinFET LPP",
+    "cache": "L2: 1MB big+1MB small, L3: 2MB",
+    "gpu": "Adreno 630",
+    "note": "",
+    "socpk_cpu_score": 66.7,
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Snapdragon 855",
+    "intro": "Qualcomm, 2019",
+    "cores": [
+      1,
+      3,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 750,
+      "multi": 2700
+    },
+    "arch": "Kryo 485 (Cortex-A76+A55, ARMv8.2-A)",
+    "process": "7nm TSMC N7",
+    "cache": "L2: 512KB+256KB*3+128KB*4, L3: 2MB",
+    "gpu": "Adreno 640",
+    "note": "",
+    "socpk_cpu_score": 48.4,
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Snapdragon 855+",
+    "intro": "Qualcomm, 2019",
+    "cores": [
+      1,
+      3,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 770,
+      "multi": 2800
+    },
+    "arch": "Kryo 485 (Cortex-A76+A55, ARMv8.2-A)",
+    "process": "7nm TSMC N7",
+    "cache": "L2: 512KB+256KB*3+128KB*4, L3: 2MB",
+    "gpu": "Adreno 640",
+    "note": "",
+    "socpk_cpu_score": 85.6,
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Snapdragon 865",
+    "intro": "Qualcomm, 2020",
+    "cores": [
+      1,
+      3,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 992,
+      "multi": 3053
+    },
+    "arch": "Kryo 585 (Cortex-A77+A55, ARMv8.2-A)",
+    "process": "7nm TSMC N7P",
+    "cache": "L2: 512KB+256KB*3+128KB*4, L3: 4MB",
+    "gpu": "Adreno 650",
+    "note": "",
+    "socpk_cpu_score": 87.2,
+    "gb6_source": "socpk::raw"
+  },
+  {
+    "name": "Snapdragon 865+",
+    "intro": "Qualcomm, 2020",
+    "cores": [
+      1,
+      3,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 970,
+      "multi": 3500
+    },
+    "arch": "Kryo 585 (Cortex-A77+A55, ARMv8.2-A)",
+    "process": "7nm TSMC N7P",
+    "cache": "L2: 512KB+256KB*3+128KB*4, L3: 4MB",
+    "gpu": "Adreno 650",
+    "note": "",
+    "socpk_cpu_score": 148.4,
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Snapdragon 870",
+    "intro": "Qualcomm, 2021",
+    "cores": [
+      1,
+      3,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 1000,
+      "multi": 3550
+    },
+    "arch": "Kryo 585 (Cortex-A77+A55, ARMv8.2-A)",
+    "process": "7nm TSMC N7P",
+    "cache": "L2: 512KB+256KB*3+128KB*4, L3: 4MB",
+    "gpu": "Adreno 650",
+    "note": "",
+    "socpk_cpu_score": 103.6,
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Snapdragon 888",
+    "intro": "Qualcomm, 2021",
+    "cores": [
+      1,
+      3,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 1130,
+      "multi": 3750
+    },
+    "arch": "Kryo 680 (Cortex-X1+A78+A55, ARMv8.2-A)",
+    "process": "5nm Samsung 5LPE",
+    "cache": "L2: 1MB+512KB*3+128KB*4, L3: 4MB",
+    "gpu": "Adreno 660",
+    "note": "",
+    "socpk_cpu_score": 114.4,
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Snapdragon 888+",
+    "intro": "Qualcomm, 2021",
+    "cores": [
+      1,
+      3,
+      0,
+      4
+    ],
+    "Gb6": {
+      "single": 1170,
+      "multi": 3800
+    },
+    "arch": "Kryo 680 (Cortex-X1+A78+A55, ARMv8.2-A)",
+    "process": "5nm Samsung 5LPE",
+    "cache": "L2: 1MB+512KB*3+128KB*4, L3: 4MB",
+    "gpu": "Adreno 660",
+    "note": "",
+    "socpk_cpu_score": 114.5,
+    "gb6_source": "estimated"
+  },
+  {
+    "name": "Apple A9",
+    "intro": "Apple, 2015",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 41.3,
+    "gb6_source": "none"
+  },
+  {
+    "name": "Apple A8",
+    "intro": "Apple, 2014",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 24.5,
+    "gb6_source": "none"
+  },
+  {
+    "name": "Apple A7",
+    "intro": "Apple, 2013",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 20.7,
+    "gb6_source": "none"
+  },
+  {
+    "name": "Apple A12Z Bionic",
+    "intro": "Apple, 2020",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": 1118,
+      "multi": 2906
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 62.6,
+    "gb6_source": "socpk::valid"
+  },
+  {
+    "name": "NVIDIA Tegra X1 (NS)",
+    "intro": "NVIDIA, 2017",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 26.9,
+    "gb6_source": "none"
+  },
+  {
+    "name": "Exynos 7420",
+    "intro": "Samsung, 2015",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 94.8,
+    "gb6_source": "none"
+  },
+  {
+    "name": "Microsoft SQ1",
+    "intro": "Microsoft, 2019",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 87.4,
+    "gb6_source": "none"
+  },
+  {
+    "name": "Amlogic S922X",
+    "intro": "Amlogic, 2019",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 202.6,
+    "gb6_source": "none"
+  },
+  {
+    "name": "Xiaomi Surge O1",
+    "intro": "Xiaomi, 2025",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 131.4,
+    "gb6_source": "none"
+  },
+  {
+    "name": "Apple M1",
+    "intro": "Apple, 2020",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 236.9,
+    "gb6_source": "none"
+  },
+  {
+    "name": "Apple M2",
+    "intro": "Apple, 2022",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 278.0,
+    "gb6_source": "none"
+  },
+  {
+    "name": "NVIDIA Tegra K1 (64-bit)",
+    "intro": "NVIDIA, 2014",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 240.3,
+    "gb6_source": "none"
+  },
+  {
+    "name": "Apple M4",
+    "intro": "Apple, 2024",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 299.4,
+    "gb6_source": "none"
+  },
+  {
+    "name": "NVIDIA Tegra X1",
+    "intro": "NVIDIA, 2015",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 97.8,
+    "gb6_source": "none"
+  },
+  {
+    "name": "Apple A14 Bionic (iPad)",
+    "intro": "Apple, 2020",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 91.4,
+    "gb6_source": "none"
+  },
+  {
+    "name": "NVIDIA Tegra K1 (32-bit)",
+    "intro": "NVIDIA, 2014",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 325.1,
+    "gb6_source": "none"
+  },
+  {
+    "name": "Apple A12X Bionic",
+    "intro": "Apple, 2018",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 54.5,
+    "gb6_source": "none"
+  },
+  {
+    "name": "Apple A12 Bionic (iPad)",
+    "intro": "Apple, 2018",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": 1144,
+      "multi": 3155
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 21.9,
+    "gb6_source": "socpk::valid"
+  },
+  {
+    "name": "Broadcom BCM2711",
+    "intro": "Broadcom, 2019",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 38.6,
+    "gb6_source": "none"
+  },
+  {
+    "name": "Xiaomi Surge S1",
+    "intro": "Xiaomi, 2017",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 86.8,
+    "gb6_source": "none"
+  },
+  {
+    "name": "Snapdragon 660",
+    "intro": "Qualcomm, 2017",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 241.3,
+    "gb6_source": "none"
+  },
+  {
+    "name": "Snapdragon 695",
+    "intro": "Qualcomm, 2021",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 236.2,
+    "gb6_source": "none"
+  },
+  {
+    "name": "Dimensity 1000L",
+    "intro": "MediaTek, 2020",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 146.2,
+    "gb6_source": "none"
+  },
+  {
+    "name": "Kirin 9000WM",
+    "intro": "Huawei, 2024",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": 975,
+      "multi": 3002
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 141.1,
+    "gb6_source": "socpk::valid"
+  },
+  {
+    "name": "Dimensity 8300-Ultra",
+    "intro": "MediaTek, 2023",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 131.4,
+    "gb6_source": "none"
+  },
+  {
+    "name": "Snapdragon 4 Gen 2",
+    "intro": "Qualcomm, 2023",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 126.5,
+    "gb6_source": "none"
+  },
+  {
+    "name": "Snapdragon 810",
+    "intro": "Qualcomm, 2015",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 120.7,
+    "gb6_source": "none"
+  },
+  {
+    "name": "Dimensity 7200-Ultra",
+    "intro": "MediaTek, 2023",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": 927,
+      "multi": 2244
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 113.5,
+    "gb6_source": "socpk::valid"
+  },
+  {
+    "name": "Kirin 9000WL",
+    "intro": "Huawei, 2024",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 109.8,
+    "gb6_source": "none"
+  },
+  {
+    "name": "Snapdragon 625",
+    "intro": "Qualcomm, 2016",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 95.7,
+    "gb6_source": "none"
+  },
+  {
+    "name": "Unisoc SC9863A",
+    "intro": "Unisoc, 2019",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 90.6,
+    "gb6_source": "none"
+  },
+  {
+    "name": "Kirin 820",
+    "intro": "Huawei, 2020",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 89.0,
+    "gb6_source": "none"
+  },
+  {
+    "name": "Snapdragon 7s Gen 2",
+    "intro": "Qualcomm, 2023",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": 1039,
+      "multi": 2916
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 88.7,
+    "gb6_source": "socpk::valid"
+  },
+  {
+    "name": "Kirin 710F",
+    "intro": "Huawei, 2018",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 88.7,
+    "gb6_source": "none"
+  },
+  {
+    "name": "Helio P70",
+    "intro": "MediaTek, 2018",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 87.5,
+    "gb6_source": "none"
+  },
+  {
+    "name": "Unisoc T616",
+    "intro": "Unisoc, 2022",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 85.6,
+    "gb6_source": "none"
+  },
+  {
+    "name": "Unisoc T770",
+    "intro": "Unisoc, 2023",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 83.5,
+    "gb6_source": "none"
+  },
+  {
+    "name": "Kirin 810",
+    "intro": "Huawei, 2019",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 81.2,
+    "gb6_source": "none"
+  },
+  {
+    "name": "Snapdragon 780G",
+    "intro": "Qualcomm, 2021",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": 984,
+      "multi": 2882
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 76.5,
+    "gb6_source": "socpk::valid"
+  },
+  {
+    "name": "Kompanio 1300T",
+    "intro": "MediaTek, 2021",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 72.6,
+    "gb6_source": "none"
+  },
+  {
+    "name": "Helio X30",
+    "intro": "MediaTek, 2017",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 70.6,
+    "gb6_source": "none"
+  },
+  {
+    "name": "Unisoc T618",
+    "intro": "Unisoc, 2021",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 70.6,
+    "gb6_source": "none"
+  },
+  {
+    "name": "Snapdragon 8 Gen 5",
+    "intro": "Qualcomm, 2026",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": 2969,
+      "multi": 10037
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 65.0,
+    "gb6_source": "socpk::valid"
+  },
+  {
+    "name": "Snapdragon 750G",
+    "intro": "Qualcomm, 2020",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 63.3,
+    "gb6_source": "none"
+  },
+  {
+    "name": "Unisoc T760",
+    "intro": "Unisoc, 2023",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 63.1,
+    "gb6_source": "none"
+  },
+  {
+    "name": "Snapdragon 636",
+    "intro": "Qualcomm, 2017",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 62.6,
+    "gb6_source": "none"
+  },
+  {
+    "name": "Helio P60",
+    "intro": "MediaTek, 2018",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 57.0,
+    "gb6_source": "none"
+  },
+  {
+    "name": "Snapdragon 730G",
+    "intro": "Qualcomm, 2019",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 52.1,
+    "gb6_source": "none"
+  },
+  {
+    "name": "Unisoc T820",
+    "intro": "Unisoc, 2024",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 52.0,
+    "gb6_source": "none"
+  },
+  {
+    "name": "Snapdragon 675",
+    "intro": "Qualcomm, 2019",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 50.9,
+    "gb6_source": "none"
+  },
+  {
+    "name": "Snapdragon 680",
+    "intro": "Qualcomm, 2021",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 46.8,
+    "gb6_source": "none"
+  },
+  {
+    "name": "Snapdragon 710",
+    "intro": "Qualcomm, 2018",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 44.1,
+    "gb6_source": "none"
+  },
+  {
+    "name": "Kirin 950",
+    "intro": "Huawei, 2015",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 42.2,
+    "gb6_source": "none"
+  },
+  {
+    "name": "Snapdragon 8s Gen 3",
+    "intro": "Qualcomm, 2024",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 40.6,
+    "gb6_source": "none"
+  },
+  {
+    "name": "Helio P35",
+    "intro": "MediaTek, 2018",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 40.3,
+    "gb6_source": "none"
+  },
+  {
+    "name": "Snapdragon 665",
+    "intro": "Qualcomm, 2019",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 40.1,
+    "gb6_source": "none"
+  },
+  {
+    "name": "Snapdragon 662",
+    "intro": "Qualcomm, 2020",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 39.4,
+    "gb6_source": "none"
+  },
+  {
+    "name": "Unisoc T610",
+    "intro": "Unisoc, 2021",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 39.0,
+    "gb6_source": "none"
+  },
+  {
+    "name": "Snapdragon 480",
+    "intro": "Qualcomm, 2021",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 35.9,
+    "gb6_source": "none"
+  },
+  {
+    "name": "Unisoc T606",
+    "intro": "Unisoc, 2021",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 35.5,
+    "gb6_source": "none"
+  },
+  {
+    "name": "Helio G85",
+    "intro": "MediaTek, 2020",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 23.3,
+    "gb6_source": "none"
+  },
+  {
+    "name": "Kirin 8000",
+    "intro": "Huawei, 2024",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 22.9,
+    "gb6_source": "none"
+  },
+  {
+    "name": "Snapdragon 439",
+    "intro": "Qualcomm, 2018",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 22.8,
+    "gb6_source": "none"
+  },
+  {
+    "name": "Snapdragon 808",
+    "intro": "Qualcomm, 2015",
+    "cores": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Gb6": {
+      "single": null,
+      "multi": null
+    },
+    "arch": "",
+    "process": "",
+    "cache": "",
+    "gpu": "",
+    "note": "",
+    "socpk_cpu_score": 20.4,
+    "gb6_source": "none"
+  }
+]
