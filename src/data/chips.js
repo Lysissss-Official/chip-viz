@@ -35,6 +35,11 @@ export const brandColors = {
   google:   '#4285F4',
   huawei:   '#CF0A2C',
   unisoc:   '#7B2D8E',
+  xiaomi:   '#FF6900',
+  nvidia:   '#76B900',
+  broadcom: '#CC092F',
+  microsoft:'#737373',
+  amlogic:  '#111111',
 }
 
 export const brandNames = {
@@ -45,6 +50,40 @@ export const brandNames = {
   google:   'Google',
   huawei:   'Huawei',
   unisoc:   'Unisoc',
+  xiaomi:   'Xiaomi',
+  nvidia:   'NVIDIA',
+  broadcom: 'Broadcom',
+  microsoft:'Microsoft',
+  amlogic:  'Amlogic',
+}
+
+export const brandLogos = {
+  apple: 'APPLE',
+  qualcomm: 'QCOM',
+  mediatek: 'MTK',
+  samsung: 'SAMSUNG',
+  google: 'G',
+  huawei: 'HUAWEI',
+  unisoc: 'UNISOC',
+  xiaomi: 'MI',
+  nvidia: 'NVIDIA',
+  broadcom: 'BRCM',
+  microsoft: 'MS',
+  amlogic: 'AMLG',
+}
+
+export const brandLogoUrls = {
+  apple: 'https://cdn.simpleicons.org/apple/111111',
+  qualcomm: 'https://cdn.simpleicons.org/qualcomm/111111',
+  mediatek: 'https://cdn.simpleicons.org/mediatek/111111',
+  samsung: 'https://cdn.simpleicons.org/samsung/111111',
+  google: 'https://cdn.simpleicons.org/google/111111',
+  huawei: 'https://cdn.simpleicons.org/huawei/111111',
+  unisoc: 'https://cdn.simpleicons.org/unisoc/111111',
+  xiaomi: 'https://cdn.simpleicons.org/xiaomi/111111',
+  nvidia: 'https://cdn.simpleicons.org/nvidia/111111',
+  broadcom: 'https://cdn.simpleicons.org/broadcom/111111',
+  microsoft: 'https://cdn.simpleicons.org/microsoft/111111',
 }
 
 export const tierLabels = {

@@ -17,8 +17,12 @@ let animFrame = null
 let width = 0
 let height = 0
 let dragging = false
-let lastDragScene = 0
+let pointerDownX = 0
+let pointerDownY = 0
+let pointerMoved = false
+let ignoreNextClick = false
 let sequence = 0
+let sceneTypeIndex = 0
 
 function colorAt(seed, fallback) {
   return fallback || palette[Math.abs(seed) % palette.length]
@@ -161,12 +165,18 @@ function pushScene(type, x, y, color, duration) {
   while (scenes.length > 2) scenes.shift()
 }
 
-function trigger(x, y, color, type = sequence % 4, duration = 62) {
+function nextSceneType() {
+  const type = sceneTypeIndex
+  sceneTypeIndex = (sceneTypeIndex + 1) % 4
+  return type
+}
+
+function trigger(x, y, color, type = nextSceneType(), duration = 62) {
   pushScene(type, x, y, colorAt(sequence, color), duration)
 }
 
 function burst(x, y, color, intensity = 1) {
-  trigger(x, y, color, sequence % 4, Math.floor(58 * intensity))
+  trigger(x, y, color, nextSceneType(), Math.floor(58 * intensity))
 }
 
 function softPulse(x, y, color) {
@@ -198,23 +208,39 @@ function handleResize() {
   canvas.getContext('2d').setTransform(dpr, 0, 0, dpr, 0, 0)
 }
 
+function isInteractiveTarget(target) {
+  return Boolean(target?.closest?.('button, a, input, select, textarea, summary, [role="button"], .chip-card, .family-chip, .rank-row, .soc-node, .die-zone'))
+}
+
 function handleClick(e) {
+  if (ignoreNextClick) {
+    ignoreNextClick = false
+    return
+  }
+  if (isInteractiveTarget(e.target)) return
   trigger(e.clientX, e.clientY, null)
 }
 
 function handleMove(e) {
-  if (!dragging || performance.now() - lastDragScene < 130) return
-  lastDragScene = performance.now()
-  trigger(e.clientX, e.clientY, null, 0, 34)
+  if (!dragging) return
+  if (Math.abs(e.clientX - pointerDownX) + Math.abs(e.clientY - pointerDownY) > 4) {
+    pointerMoved = true
+  }
 }
 
 function handlePointerDown(e) {
+  if (isInteractiveTarget(e.target)) return
   dragging = true
-  lastDragScene = 0
-  trigger(e.clientX, e.clientY, null)
+  pointerDownX = e.clientX
+  pointerDownY = e.clientY
+  pointerMoved = false
 }
 
-function handlePointerUp() {
+function handlePointerUp(e) {
+  if (dragging && !pointerMoved && !isInteractiveTarget(e.target)) {
+    trigger(e.clientX, e.clientY, null)
+    ignoreNextClick = true
+  }
   dragging = false
 }
 
@@ -231,7 +257,8 @@ function handleKeyDown(e) {
 function handleVisualEvent(e) {
   const { x, y, color, intensity = 1, soft = false } = e.detail || {}
   if (typeof x !== 'number' || typeof y !== 'number') return
-  trigger(x, y, color, soft ? 0 : sequence % 4, soft ? 32 : Math.floor(58 * intensity))
+  ignoreNextClick = true
+  trigger(x, y, color, soft ? 0 : nextSceneType(), soft ? 32 : Math.floor(58 * intensity))
 }
 
 defineExpose({ burst, softPulse })

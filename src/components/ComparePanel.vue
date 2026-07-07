@@ -19,7 +19,7 @@
             <th>Metric</th>
             <th v-for="chip in chips" :key="chip.id">
               <div class="chip-heading">
-                <span class="chip-icon">{{ chip.icon }}</span>
+                <BrandLogo :brand="chip.brand" size="sm" />
                 <span class="chip-name">{{ chip.name }}</span>
                 <button class="remove-btn" @click="$emit('remove', chip.id)">[x]</button>
               </div>
@@ -50,6 +50,7 @@
 
 <script setup>
 import { brandColors, brandNames, tierLabels } from '../data/chips.js'
+import BrandLogo from './BrandLogo.vue'
 
 defineProps({
   chips: { type: Array, default: () => [] },
@@ -188,10 +189,6 @@ function barStyle(chip) {
   align-items: center;
   gap: 8px;
   min-width: 190px;
-}
-
-.chip-icon {
-  font-size: 22px;
 }
 
 .chip-name {

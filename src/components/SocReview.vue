@@ -4,7 +4,7 @@
       <div>
         <div class="section-tag">[SOC REVIEW]</div>
         <h1>Mobile SoC Atlas</h1>
-        <p>Rewritten from the SJTU class dataset into the CHIPVIZ visual system: year cloud, GB6 board, and pair duel.</p>
+        <p>A compact overview of mobile SoCs, benchmark scores, vendors, years, and side-by-side comparisons.</p>
       </div>
       <div class="mode-tabs">
         <button :class="{ active: mode === 'cloud' }" @click="mode = 'cloud'">Cloud</button>
@@ -127,7 +127,7 @@
 
 <script setup>
 import { computed, ref } from 'vue'
-import rawData from '../data/socReviewData.json'
+import rawData from '../data/chipData.json'
 
 const socs = rawData.map((soc, index) => ({ ...soc, _id: index }))
 
@@ -228,7 +228,7 @@ function rankWidth(soc) {
 }
 
 function sourceLabel(source) {
-  return { 'socpk::valid': 'measured', 'socpk::raw': 'raw', estimated: 'estimated', none: 'none' }[source] || source || '—'
+  return { 'socpk::valid': 'socpk valid', 'socpk::raw': 'socpk raw', estimated: 'needs check', none: 'missing' }[source] || source || '—'
 }
 
 function coresText(soc) {

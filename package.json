@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "update:gb6:nanoreview": "node scripts/update-geekbench-from-nanoreview.mjs"
   },
   "dependencies": {
     "vue": "^3.5.13"

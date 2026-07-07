@@ -34,8 +34,13 @@
 
       <div class="score-bar-wrap">
         <div class="score-label">
-          <span>Geekbench Score</span>
-          <span class="score-val">{{ chip.score.toLocaleString() }}</span>
+          <span>Geekbench 6</span>
+          <span class="score-val">{{ formatScore(chip.gb6_multi || chip.Gb6?.multi || chip.score) }}</span>
+        </div>
+        <div class="gb6-row">
+          <span>Single {{ formatScore(chip.gb6_single || chip.Gb6?.single) }}</span>
+          <span>Multi {{ formatScore(chip.gb6_multi || chip.Gb6?.multi) }}</span>
+          <span>{{ sourceLabel }}</span>
         </div>
         <div class="score-bar">
           <div
@@ -47,6 +52,15 @@
 
       <div class="desc-block">
         <p class="desc-text">{{ chip.desc }}</p>
+      </div>
+
+      <div v-if="sourceLinks.length" class="source-block">
+        <div class="source-title">Data Sources</div>
+        <div class="source-links">
+          <a v-for="source in sourceLinks" :key="source.href + source.label" :href="source.href" target="_blank" rel="noreferrer">
+            {{ source.label }}
+          </a>
+        </div>
       </div>
     </div>
   </div>
@@ -63,7 +77,31 @@ const props = defineProps({
 const brandColor = computed(() => brandColors[props.chip.brand] || '#201d1d')
 const brandName = computed(() => brandNames[props.chip.brand] || props.chip.brand)
 const tierLabel = computed(() => tierLabels[props.chip.tier] || props.chip.tier)
-const scorePercent = computed(() => Math.min((props.chip.score / 12000) * 100, 100))
+const scorePercent = computed(() => Math.min(((props.chip.gb6_multi || props.chip.Gb6?.multi || props.chip.score || 0) / 12000) * 100, 100))
+const sourceLabel = computed(() => {
+  const source = props.chip.gb6_source
+  return { 'socpk::valid': 'socpk valid', 'socpk::raw': 'socpk raw', estimated: 'needs check', none: 'missing' }[source] || source || '—'
+})
+const sourceLinks = computed(() => {
+  const sources = props.chip.data_sources || {}
+  const links = []
+  if (sources.geekbench6) links.push({ label: `Geekbench · ${sourceLabel.value}`, href: sources.geekbench6 })
+  for (const href of sources.specs || []) links.push({ label: sourceName(href), href })
+  return [...new Map(links.map(link => [link.href, link])).values()]
+})
+
+function formatScore(value) {
+  return value == null ? '—' : Number(value).toLocaleString()
+}
+
+function sourceName(href) {
+  if (href.includes('nanoreview')) return 'NanoReview Specs'
+  if (href.includes('techpowerup')) return 'TechPowerUp Specs'
+  if (href.includes('wikipedia')) return 'Wikipedia'
+  if (href.includes('qualcomm')) return 'Qualcomm'
+  if (href.includes('apple')) return 'Apple'
+  return new URL(href).hostname.replace(/^www\./, '')
+}
 </script>
 
 <style scoped>
@@ -188,6 +226,16 @@ const scorePercent = computed(() => Math.min((props.chip.score / 12000) * 100, 1
   color: var(--ink);
 }
 
+.gb6-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--stone);
+}
+
 .score-bar {
   height: 6px;
   background: var(--surface-card);
@@ -218,5 +266,42 @@ const scorePercent = computed(() => Math.min((props.chip.score / 12000) * 100, 1
 
 .monospace {
   font-variant-numeric: tabular-nums;
+}
+
+.source-block {
+  padding: 14px;
+  background: var(--surface-soft);
+  border-radius: var(--radius-sm);
+}
+
+.source-title {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--mute);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+}
+
+.source-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.source-links a {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--ink);
+  text-decoration: none;
+  border: 1px solid var(--hairline);
+  border-radius: var(--radius-sm);
+  padding: 4px 8px;
+  background: var(--canvas);
+}
+
+.source-links a:hover {
+  border-color: var(--hairline-strong);
 }
 </style>

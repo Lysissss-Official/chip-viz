@@ -31,7 +31,7 @@
             @click="emitSelect(chip, $event)"
           >
             <div class="node-wrap">
-              <span class="node" :style="{ borderColor: family.color }">{{ chip.icon }}</span>
+              <span class="node" :style="{ borderColor: family.color }"><BrandLogo :brand="chip.brand" size="sm" /></span>
             </div>
             <div class="generation-card">
               <div class="generation-top">
@@ -58,13 +58,22 @@
 
 <script setup>
 import { computed } from 'vue'
-import { chips, brandColors, brandNames } from '../data/chips.js'
+import chips from '../data/chipData.json'
+import { brandColors, brandNames } from '../data/chips.js'
+import BrandLogo from './BrandLogo.vue'
 
 const emit = defineEmits(['select'])
 
-const familyOrder = ['apple', 'qualcomm', 'mediatek', 'samsung', 'google', 'huawei', 'unisoc']
+const preferredFamilyOrder = ['apple', 'qualcomm', 'mediatek', 'samsung', 'google', 'huawei', 'unisoc']
+const familyOrder = computed(() => {
+  const brands = [...new Set(chips.map(chip => chip.brand).filter(Boolean))]
+  return [
+    ...preferredFamilyOrder.filter(brand => brands.includes(brand)),
+    ...brands.filter(brand => !preferredFamilyOrder.includes(brand)).sort(),
+  ]
+})
 
-const families = computed(() => familyOrder
+const families = computed(() => familyOrder.value
   .map(brand => {
     const items = chips
       .filter(chip => chip.brand === brand)

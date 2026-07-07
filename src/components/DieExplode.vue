@@ -113,7 +113,7 @@
 
 <script setup>
 import { ref, computed } from 'vue'
-import mergedChips from '../data/mergedData.json'
+import mergedChips from '../data/chipData.json'
 import { brandColors, brandNames } from '../data/chips.js'
 
 const props = defineProps({

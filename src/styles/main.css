@@ -1,4 +1,5 @@
 :root {
+  color-scheme: light;
   --ink: #201d1d;
   --ink-deep: #0f0000;
   --charcoal: #302c2c;
@@ -17,6 +18,25 @@
   --radius-sm: 4px;
   --radius-full: 9999px;
   --font-mono: 'JetBrains Mono', 'IBM Plex Mono', 'SF Mono', 'Menlo', 'Monaco', 'Consolas', 'Liberation Mono', 'Courier New', monospace;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --ink: #f2eeee;
+  --ink-deep: #fff7f7;
+  --charcoal: #d8d0d0;
+  --body: #c8c0c0;
+  --mute: #a9a0a0;
+  --stone: #8f8787;
+  --ash: #6f6868;
+  --canvas: #111010;
+  --surface-soft: #171515;
+  --surface-card: #211e1e;
+  --surface-dark: #f2eeee;
+  --hairline: rgba(255, 245, 245, 0.13);
+  --hairline-strong: #8a8080;
+  --accent: #70b7ff;
+  --accent-hover: #9cccff;
 }
 
 * {
